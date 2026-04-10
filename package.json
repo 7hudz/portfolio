@@ -1,6 +1,7 @@
 {
-  "homepage": "https://developerfolio.js.org/",
-  "name": "developerfolio",
+  
+  "name": "MohammedMousa",
+  "homepage": "https://7hudz.github.io/portfolio",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -22,7 +23,7 @@
   },
   "scripts": {
     "predeploy": "npm run build",
-    "start": "node fetch.js && react-scripts start",
+    "start": "react-scripts start",
     "build": "node fetch.js && react-scripts build",
     "deploy": "gh-pages -b master -d build",
     "test": "react-scripts test",
